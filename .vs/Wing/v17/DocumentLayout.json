@@ -1,0 +1,78 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SBS GAME\\Desktop\\Wing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{849B741D-1BAF-D8AC-9E9B-E7B33B010C0A}|Assembly-CSharp.csproj|c:\\users\\sbs game\\desktop\\wing\\assets\\scripts\\wing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849B741D-1BAF-D8AC-9E9B-E7B33B010C0A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\wing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849B741D-1BAF-D8AC-9E9B-E7B33B010C0A}|Assembly-CSharp.csproj|c:\\users\\sbs game\\desktop\\wing\\assets\\scripts\\missile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849B741D-1BAF-D8AC-9E9B-E7B33B010C0A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\missile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849B741D-1BAF-D8AC-9E9B-E7B33B010C0A}|Assembly-CSharp.csproj|C:\\Users\\SBS GAME\\Desktop\\Wing\\assets\\scripts\\sky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849B741D-1BAF-D8AC-9E9B-E7B33B010C0A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Missile.cs",
+              "DocumentMoniker": "C:\\Users\\SBS GAME\\Desktop\\Wing\\Assets\\Scripts\\Missile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Missile.cs",
+              "ToolTip": "C:\\Users\\SBS GAME\\Desktop\\Wing\\Assets\\Scripts\\Missile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Missile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T06:43:25.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Wing.cs",
+              "DocumentMoniker": "C:\\Users\\SBS GAME\\Desktop\\Wing\\Assets\\Scripts\\Wing.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Wing.cs",
+              "ToolTip": "C:\\Users\\SBS GAME\\Desktop\\Wing\\Assets\\Scripts\\Wing.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Wing.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:51:53.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sky.cs",
+              "DocumentMoniker": "C:\\Users\\SBS GAME\\Desktop\\Wing\\Assets\\Scripts\\Sky.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Sky.cs",
+              "ToolTip": "C:\\Users\\SBS GAME\\Desktop\\Wing\\Assets\\Scripts\\Sky.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Sky.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:40:44.828Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
