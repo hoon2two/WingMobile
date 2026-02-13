@@ -8,6 +8,10 @@ public class Wing : MonoBehaviour
 
     [SerializeField] Transform missile; //미사일 프리팹
 
+    public Transform rPos;  //프리팹 생성위치
+    public Transform lPos;
+
+    bool isFire = true; //코루틴 제어 플래그
 
     // Start is called before the first frame update
     void Start()
@@ -66,13 +70,26 @@ public class Wing : MonoBehaviour
 
     void ShootMissile()
     {
-        if( Input.GetButton("Fire1"))
+        if( Input.GetButton("Fire1") && isFire)
         {
             //Debug.Log("발사");
-            Transform tr = Instantiate(missile, transform.position, transform.rotation);
-
-            tr.GetComponent<Rigidbody>().velocity = Vector3.forward * 80 * Time.deltaTime;
+            StartCoroutine(MakeMissile());
         }
+    }
+
+    IEnumerator MakeMissile()
+    {
+        isFire = false;
+
+        Transform tr_1 = Instantiate(missile, rPos.position, rPos.rotation);
+        Transform tr_2 = Instantiate(missile, lPos.position, lPos.rotation);
+
+        tr_1.GetComponent<Rigidbody>().velocity = Vector3.forward * 80;
+        tr_2.GetComponent<Rigidbody>().velocity = Vector3.forward * 80;
+
+        yield return new WaitForSeconds(0.1f);
+
+        isFire = true;
     }
 
 }
