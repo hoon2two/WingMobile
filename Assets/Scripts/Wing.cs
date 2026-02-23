@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Wing : MonoBehaviour
 {
@@ -22,8 +23,9 @@ public class Wing : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        MoveWing();
-        ShootMissile();
+        //MoveWing();
+        //ShootMissile();
+        ShootMissileM();
     }
 
     void MoveWing()
@@ -68,11 +70,21 @@ public class Wing : MonoBehaviour
 
     }
 
+    // PC
     void ShootMissile()
     {
         if( Input.GetButton("Fire1") && isFire)
         {
             //Debug.Log("발사");
+            StartCoroutine(MakeMissile());
+        }
+    }
+
+    //모바일
+    void ShootMissileM()
+    {
+        if(GameManager.instance.isFire && isFire)
+        {
             StartCoroutine(MakeMissile());
         }
     }
@@ -92,4 +104,30 @@ public class Wing : MonoBehaviour
         isFire = true;
     }
 
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.tag == "AST")
+        {
+            GameManager.instance.hp--;
+
+            other.GetComponent<Ast>().hp = 0;
+            other.GetComponent<Ast>().Hit();
+
+            if(GameManager.instance.hp <= 0)
+            {
+                GameManager.instance.hp = 0;    //음수 표기 방지용
+                this.gameObject.SetActive(false);
+
+                //재시작 버튼
+                GameManager.instance.restartBtn.gameObject.SetActive(true);
+            }
+
+            GameManager.instance.hpText.text = "체력: " + GameManager.instance.hp;
+        }
+    }
+
+    public void Restart()
+    {
+        SceneManager.LoadScene("Main");
+    }
 }

@@ -8,7 +8,7 @@ public class Ast : MonoBehaviour
     Transform tr;
 
     int speed;
-    int hp; // 운석 체력
+    public int hp; // 운석 체력
 
     private void Awake()
     {
@@ -42,6 +42,8 @@ public class Ast : MonoBehaviour
 
             Transform obj = Instantiate(GameManager.instance.expHit, tr.position, Quaternion.identity);
             Destroy(obj.gameObject, 1.0f);
+
+            GameManager.instance.scoreText.text = "점수: " + (GameManager.instance.score += 10);
         }
 
         else
@@ -50,6 +52,7 @@ public class Ast : MonoBehaviour
             Destroy(tr.gameObject);
 
             Destroy(obj.gameObject, 1.0f);
+            GameManager.instance.scoreText.text = "점수: " + (GameManager.instance.score += 100);
         }
     }
 }
